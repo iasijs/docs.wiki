@@ -2,7 +2,7 @@ Welcome to the IasiJS Guide for Codecamp Speakers wiki!
 
 This wiki page serves as a collection of resources and information in preparation for the [Web technologies track of Codecamp](http://iasi.codecamp.ro/#agenda).
 
-Visit the [Editions](Editions) page for the full list of Codecamp editions.
+The full list of Codecamp editions is available [here](Codecamp-Editions).
 
 ### Commitments
 By being a speaker on the track sponsored by IasiJS, you will:
