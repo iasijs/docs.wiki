@@ -4,4 +4,4 @@ This wiki page serves as a collection of resources and information in preparatio
 
 ### Codecamp Editions
 Access the edition you're speaking at for more info
-* [March 24th 2018](2018-March)
+* [March 24th 2018](Codecamp-2018-March)
