@@ -12,4 +12,4 @@ By being a speaker on the track sponsored by IasiJS, you will:
 * do a dry run of your presentation
 
 ### Talk Format
-Codecamp Iasi is a day-long event and the Web track sponsored by IasiJS is comprised of 7 talks, each of 45 minutes in length, with 5-10 minutes for Q&A.
+Codecamp Iasi is a day-long event and the Web track sponsored by IasiJS is comprised of 7 talks, each of 45 minutes in length and should include 5-10 minutes for Q&A.
