@@ -13,7 +13,7 @@ This year's [Iasi Spring Codecamp](http://iasi.codecamp.ro/) is on **March 24th*
 
 ### Dry Run Schedule
 * February 22nd - TBD
-* March 1st - Ecaterina Moraru
+* March 1st - Ecaterina Moraru, Dragos Silion
 * March 8th - Alexandru Păvăloi 
 * March 15th - TBD
 * March 22nd - TBD
